@@ -1,8 +1,4 @@
 | ID | Title/Purpose | Steps/Instruction | Expected Result | Actual Result | Passed/Failed/Blocked |
 |---|---|---|---|---|---|
-| TC_US3_1 |  |  |  |  |  |
-| TC_US3_2 |  |  |  |  |  |
-| TC_US3_3 |  |  |  |  |  |
-| TC_US3_4 |  |  |  |  |  |
-| TC_US3_5 |  |  |  |  |  |
-| TC_US3_6 |  |  |  |  |  |
+| TC_US3_1 | Positive:<br/>Web-page "Timesheet 3.5.html" is loading | 1. Open web-page "Timesheet 3.5.html"<br/>2. Check errors in Console (F12) | Errors are missing | Error are missing | Passed |
+| TC_US3_2 | Positive:<br/>The formatting of the field "total" by the number of hours |  1. Open web-page "Timesheet 3.5.html"<br/>2. Chose random user with a lot of features and differend number of hours in field "total" | 1. If the value in "total" is greater than or equal 9, fields are red<br/>2. If values less than or equal 7, fields are yellow<br/>3. If the value in "total" is another, fields are green<br/>4. If "total" is empty, fields has no color | The formatting is applied correctly | Passed |
