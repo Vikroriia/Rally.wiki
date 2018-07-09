@@ -1,8 +1,9 @@
 | ID | Title/Purpose | Steps/Instruction | Expected Result | Actual Result | Passed/Failed/Blocked |
 |---|---|---|---|---|---|
-| TC_US4_1 |  |  |  |  |  |
-| TC_US4_2 |  |  |  |  |  |
-| TC_US4_3 |  |  |  |  |  |
-| TC_US4_4 |  |  |  |  |  |
-| TC_US4_5 |  |  |  |  |  |
-| TC_US4_6 |  |  |  |  |  |
+| TC_US4_1 | Positive:<br/>Web-page "Timesheet 3.5.html" is loading | 1. Open web-page "Timesheet 3.5.html"<br/>2. Check errors in Console (F12) | Errors are missing | Error are missing | Passed |
+| TC_US4_2 | Positive:<br/>User choice | 1. Open web-page "Timesheet 3.5.html"<br/>2. Select random user<br/>3. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
+| TC_US4_3 | Positive:<br/>Button "Refresh" works | 1. Open web-page "Timesheet 3.5.html"<br/>2. Click on button "Refresh" <br/>3. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
+| TC_US4_4 | Positive:<br/>Button "Past" works | 1. Open web-page "Timesheet 3.5.html"<br/>2. Click on button "Past" <br/>3. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
+| TC_US4_5 | Positive:<br/>Button "Future" works | 1. Open web-page "Timesheet 3.5.html"<br/>2. Click on button "Future" <br/>3. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
+| TC_US4_6 | Positive:<br/>Checkbox "Active users only" works | 1. Open web-page "Timesheet 3.5.html"<br/>2. Check the drop-down list of users<br/>3. Uncheck checkbox "Active users only"<br/>4. Check on the drop-down list of users<br/>5. Check checkbox "Active users only"<br/>6. Check on the drop-down list of users<br/>7. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
+| TC_US4_7 | Positive:<br/>Checkbox "Use comma for decimals" works | 1. Open web-page "Timesheet 3.5.html"<br/>2. Uncheck checkbox "Use comma for decimals"<br/>4. Check checkbox "Use comma for decimals"<br/>6. Check errors in Console (F12) | Errors are missing | Errors are missing | Passed |
